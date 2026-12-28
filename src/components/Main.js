@@ -145,7 +145,13 @@ class Main extends React.Component {
               <th>Description</th>
             </tr>
             <tr>
-              <td><a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-g3ff-q88g-chrj">GHSA-g3ff-q88g-chrj</a></td>
+              <td><a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-fjhc-m6c2-3224">CVE-2026-159571</a></td>
+              <td>Argo CD</td>
+              <td>High (8.2)</td>
+              <td>Extension proxy forwarded client-supplied user group and target cluster headers to backends, enabling forged group membership</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-g3ff-q88g-chrj">CVE-2026-159573</a></td>
               <td>Argo CD</td>
               <td>Moderate (4.9)</td>
               <td>Extension proxy RBAC namespace omission allowed cross-namespace access when applications-in-any-namespace was enabled</td>

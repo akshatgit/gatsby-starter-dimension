@@ -1,13 +1,48 @@
 const cvePosts = [
   {
-    id: 'GHSA-g3ff-q88g-chrj',
+    id: 'CVE-2026-159571',
+    project: 'Argo CD',
+    severity: 'High',
+    score: '8.2',
+    date: '2026-12-15',
+    desc: 'Extension proxy forwarded client-supplied user group and target cluster headers to backends, letting users without groups forge group membership and redirect backends to attacker-controlled cluster URLs.',
+    url: 'https://github.com/argoproj/argo-cd/security/advisories/GHSA-fjhc-m6c2-3224',
+    aliases: ['GHSA-fjhc-m6c2-3224'],
+    references: [
+      {
+        label: 'VulnCheck advisory',
+        url: 'https://www.vulncheck.com/advisories/argo-cd-2.9.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-header-spoofing-via-proxy-extensions',
+      },
+      {
+        label: 'Argo CD v3.6.7 release notes',
+        url: 'https://github.com/argoproj/argo-cd/releases/tag/v3.6.7',
+      },
+    ],
+    coverage: [
+      {
+        outlet: 'tl;dr daily news',
+        url: 'https://tldrdailynews.com/news/cybersecurity/cybersecurity/argo-cd-patches-header-spoofing-flaw-in-proxy-extensions-fv2zntwhaj',
+      },
+      {
+        outlet: 'Ostorlab',
+        url: 'https://blog.ostorlab.co/argo-cd-repo-server-rce-symlinks-cve-2026-159562.html',
+      },
+    ],
+  },
+  {
+    id: 'CVE-2026-159573',
     project: 'Argo CD',
     severity: 'Moderate',
     score: '4.9',
     date: '2026-10-07',
     desc: 'Extension proxy RBAC omitted the application namespace when applications-in-any-namespace was enabled, allowing cross-namespace extension access within the same project.',
     url: 'https://github.com/argoproj/argo-cd/security/advisories/GHSA-g3ff-q88g-chrj',
+    aliases: ['GHSA-g3ff-q88g-chrj'],
     references: [
+      {
+        label: 'VulnCheck advisory',
+        url: 'https://www.vulncheck.com/advisories/argo-cd-2.7.0-before-3.3.15-3.4.0-before-3.4.10-3.5.0-before-3.5.4-and-3.6.0-rc1-proxy-extension-rbac-bypass-ignoring-application-namespace',
+      },
       {
         label: 'Argo CD v3.5.4 release notes',
         url: 'https://github.com/argoproj/argo-cd/releases/tag/v3.5.4',
@@ -21,6 +56,10 @@ const cvePosts = [
       {
         outlet: 'Maborak Technologies',
         url: 'https://www.maborak.com/blog/argo-cd-october-2026-security-releases',
+      },
+      {
+        outlet: 'tl;dr daily news',
+        url: 'https://tldrdailynews.com/news/technology/technology/argo-cd-patches-proxy-extension-rbac-bypass-flaw-n3d2xrhk54',
       },
     ],
   },
