@@ -17,4 +17,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://akshatsinha.xyz/sitemap.xml
+Sitemap: https://akshatsinha.netlify.app/sitemap.xml

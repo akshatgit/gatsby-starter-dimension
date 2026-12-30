@@ -4,7 +4,7 @@ module.exports = {
     author: 'Akshat Sinha',
     description:
       'Senior Site Reliability Engineer at Rubrik. Network security professional.',
-    siteUrl: 'https://akshatsinha.xyz',
+    siteUrl: 'https://akshatsinha.netlify.app',
   },
   plugins: [
     'gatsby-plugin-postcss',

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { FiLinkedin, FiGithub, FiX } from 'react-icons/fi'
+import { SiOrcid } from 'react-icons/si'
 import QRCode from 'react-qr-code'
 
 const linkedInUrl = 'https://www.linkedin.com/in/akshat-sinha-568765167/'
@@ -48,6 +49,17 @@ const Contact = () => {
                 className="hover:text-apple-blue dark:hover:text-dark-blue transition-colors"
               >
                 github.com/akshatgit
+              </a>
+            </div>
+            <div className="flex items-center gap-3 text-sm text-apple-mid-gray dark:text-dark-muted">
+              <SiOrcid className="w-4 h-4 text-apple-blue dark:text-dark-blue shrink-0" />
+              <a
+                href="https://orcid.org/0009-0003-3494-1714"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-apple-blue dark:hover:text-dark-blue transition-colors"
+              >
+                orcid.org/0009-0003-3494-1714
               </a>
             </div>
           </div>
