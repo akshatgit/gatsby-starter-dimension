@@ -7,11 +7,11 @@ const jobs = [
     title: 'Senior Software Engineer, SRE',
     period: 'Aug 2023 – Present · Palo Alto, CA',
     bullets: [
-      'Serving as Incident Commander for 2+ years — leading cross-functional response for critical production incidents, coordinating engineering, comms, and executive stakeholders.',
-      'Spearheaded Observability as Code (Terraform) migration for 50+ teams, leading 3 SREs over 4 quarters with reusable alert templates.',
-      'Capacity-planned the company-wide Jenkins cluster, cutting build queue delays by 30% and reducing pod scheduling failures.',
-      'Led design and rollout of a StackStorm-based auto-remediation framework, reducing MTTR via least-privilege automation.',
-      'Built an LLM-powered Slack summarizer with role-specific contexts (manager vs. on-call) and a GenAI documentation translator.',
+      "Designed and built an MCP gateway that lets on-call engineers debug production with AI agents instead of through a bastion, now live with 3 teams after addressing security review's concerns. The server authorizes every request against team ownership and the PagerDuty rotation, and only approved read-only tools can run.",
+      'Moved production CI/CD from an open-access model to a locked-down central Jenkins to support SOX compliance, and migrated live pipelines from GCP owner roles to least-privilege access.',
+      'Incident Commander for 2+ years, coordinating engineering, customer communications and executives through critical incidents. Identified recurring failure patterns, and built an AI skill that drafts outage reports and flags product impact missed during mitigation.',
+      'Led 3 SREs over 4 quarters to move observability assets for 50+ teams into Terraform, with reusable workflows, validation and alert templates. Added frontend observability.',
+      'Led design and rollout of a StackStorm framework where teams onboard their own workflows to automate repetitive fixes, with approval gates and dedicated service accounts.',
     ],
   },
   {
@@ -41,8 +41,8 @@ const jobs = [
     period: 'Jun 2018 – Dec 2020 · Mumbai, India',
     team: 'Ads Serving Team',
     bullets: [
-      'Built and deployed a vulnerability detection system (Wazuh + ElasticSearch), fixing 1000+ system-level issues across the fleet.',
-      'Migrated 10+ legacy applications to Kubernetes/Nomad, cutting infrastructure costs by 50%.',
+      'Built and deployed a vulnerability detection system (Wazuh + Elasticsearch), fixing 1000+ system-level issues across the fleet.',
+      'Moved 10+ legacy applications to Nomad containers without downtime, improving resource utilization by about 50%.',
       'Enhanced monitoring stack with Prometheus and Grafana to support mission-critical SLAs.',
     ],
   },

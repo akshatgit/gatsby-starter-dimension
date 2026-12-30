@@ -4,7 +4,7 @@
 
 ## Work
 
-- Senior Software Engineer, SRE at Rubrik (Aug 2023–Present, Palo Alto CA) — Incident Commander, Observability as Code, auto-remediation, LLM tooling
+- Senior Software Engineer, SRE at Rubrik (Aug 2023–Present, Palo Alto CA) — Incident Commander, secure AI access to production (MCP gateway), secure CI/CD, observability, auto-remediation
 - Site Reliability Engineer at TikTok USDS (Dec 2022–Aug 2023, Mountain View CA) — Video Architecture Team
 - Production Engineer Intern at Meta (May–Aug 2022, Menlo Park CA) — Payments Team
 - Site Reliability Engineer at Media.Net/Directi (Jun 2018–Dec 2020, Mumbai India) — Ads Serving Team
@@ -33,7 +33,7 @@
 - CVE-2026-9277 (High, 8.1) — Shell command injection via unescaped newlines in shell-quote quote() object .op values
 - CVE-2026-44007 (Critical, 9.1) — Sandbox escape to arbitrary OS command execution in vm2 when NodeVM is created with nesting: true
   Media coverage: The Hacker News, CSO Online, ThreatAft, GBHackers, CyberPress, Mena CyberWire
-- CVE-2026-33309 (Critical, 10.0) — Arbitrary file write via path traversal in Langflow v2 file upload API, enabling RCE
+- CVE-2026-33309 (Critical, 9.9) — Arbitrary file write via path traversal in Langflow v2 file upload API, enabling RCE
 - CVE-2026-33484 (High, 7.5) — Unauthenticated IDOR on image download endpoint in Langflow
 - CVE-2026-28786 (Moderate, 4.3) — Path traversal in Open WebUI audio transcription endpoint
 

@@ -187,7 +187,7 @@ const cvePosts = [
     id: 'CVE-2026-33309',
     project: 'Langflow',
     severity: 'Critical',
-    score: '10.0',
+    score: '9.9',
     date: '2026-03-15',
     desc: 'Arbitrary file write via path traversal in the v2 file upload API enabled remote code execution through a multipart filename bypass.',
     url: 'https://github.com/langflow-ai/langflow/security/advisories/GHSA-g2j9-7rj2-gm6c',
